@@ -1,0 +1,4 @@
+__pycache__/
+# bulgular ve gerçek kapsam depoya girmesin
+bulgular/
+kapsam.txt

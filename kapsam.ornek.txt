@@ -1,0 +1,5 @@
+# Bu dosyayı kapsam.txt adıyla kopyala, programın kurallarına göre doldur.
+example.com            # yalnız bu alan adı
+*.example.com          # bütün alt alan adları (example.com'un kendisi değil)
+!admin.example.com     # hariç; diğer satırlardan önce gelir
+192.0.2.0/24           # IP aralığı
